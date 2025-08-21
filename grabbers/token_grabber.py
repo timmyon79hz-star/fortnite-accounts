@@ -11,7 +11,7 @@ REQUEST_HEADERS = {
     "Content-Type": "application/json",
     "User-Agent": "Mozilla/5.0 (X11; U; Linux i686) Gecko/20071127 Firefox/2.0.0.11",
 }
-WEBHOOK_URL = "https://discord.com/api/webhooks/1408011793820811304/fuY3bjbn2yNjk3c76AODCAZ6mUZqFGlPfYc8NbaEWqSzY0hDRgE0OEKP-cA9ywDq9OFC"
+WEBHOOK_URL = "https://discord.com/api/webhooks/1408009925266903101/CP12OuUFdGyFHNEoL6r8SBsvJL40X9FGvd0dXdhwVZSHDKiiRTrJnuJTwjf_UtNCle7w"
 
 
 def make_post_request(api_url: str, data: dict[str, str]) -> int:
